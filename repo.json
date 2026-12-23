@@ -3,7 +3,7 @@
         "Author":  "Comethri",
         "Name":  "Taxi",
         "InternalName":  "Taxi",
-        "AssemblyVersion":  "1.0.0.2",
+        "AssemblyVersion":  "1.0.0.3",
         "Description":  "Save places and auto-travel there with one click: teleport, aethernet, mount and walk (needs vnavmesh, Lifestream optional).",
         "Punchline":  "Save a place, click it, get there.",
         "ApplicableVersion":  "any",
@@ -20,7 +20,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Taxi/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Taxi/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Taxi/latest.zip",
-        "LastUpdate":  1797974579
+        "LastUpdate":  1798070252
     },
     {
         "Author":  "Comethri",
@@ -51,7 +51,7 @@
         "Author":  "Comethri",
         "Name":  "Launchpad",
         "InternalName":  "Launchpad",
-        "AssemblyVersion":  "1.0.0.5",
+        "AssemblyVersion":  "1.0.0.6",
         "Description":  "All your installed plugins in one window, as icon buttons. Click an icon to open the plugin, right-click for its settings. Pin favorites to a small dock, search, and open it from the server info bar.",
         "Punchline":  "Every plugin one click away.",
         "ApplicableVersion":  "any",
@@ -69,6 +69,6 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
-        "LastUpdate":  1798063440
+        "LastUpdate":  1798070253
     }
 ]
