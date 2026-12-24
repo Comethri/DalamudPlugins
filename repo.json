@@ -51,7 +51,7 @@
         "Author":  "Comethri",
         "Name":  "Launchpad",
         "InternalName":  "Launchpad",
-        "AssemblyVersion":  "1.0.0.6",
+        "AssemblyVersion":  "1.0.0.7",
         "Description":  "All your installed plugins in one window, as icon buttons. Click an icon to open the plugin, right-click for its settings. Pin favorites to a small dock, search, and open it from the server info bar.",
         "Punchline":  "Every plugin one click away.",
         "ApplicableVersion":  "any",
@@ -69,6 +69,6 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Launchpad/latest.zip",
-        "LastUpdate":  1798070253
+        "LastUpdate":  1798084886
     }
 ]
