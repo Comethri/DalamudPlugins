@@ -26,8 +26,8 @@
         "Author":  "Comethri",
         "Name":  "Market Board Utils",
         "InternalName":  "Undercut",
-        "AssemblyVersion":  "1.0.0.7",
-        "Description":  "Retainer market tools: scans your listings at the summoning bell, compares prices live, undercuts by 1 gil with one click, lists items from your bags or straight from a retainer, sells to merchants, sorts your retainers\u0027 storage, buys and melds the materia for a xivgear set, tells you whether crafting an item is worth it, tracks sales, travels to your favorite bell (with Taxi) and collects your retainers\u0027 gil.",
+        "AssemblyVersion":  "1.0.0.8",
+        "Description":  "Retainer market tools: scans your listings at the summoning bell, compares prices live, undercuts by 1 gil with one click, lists items from your bags or straight from a retainer, sells to merchants, sorts your retainers\u0027 storage, buys and melds the materia for a xivgear set, finds recipes worth crafting, buys on other worlds of your data center (with Lifestream), shows missing collectibles, what your currencies buy and where you stand with the allied societies, tracks sales, travels to your favorite bell (with Taxi) and collects your retainers\u0027 gil.",
         "Punchline":  "Undercut, sell and collect gil with one click.",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
@@ -45,7 +45,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Undercut/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Undercut/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/Comethri/DalamudPlugins/main/Undercut/latest.zip",
-        "LastUpdate":  1798087843
+        "LastUpdate":  1798168515
     },
     {
         "Author":  "Comethri",
